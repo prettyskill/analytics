@@ -14,7 +14,7 @@
 
     <script src="dist/handlebars.runtime-NWIB6V2M.js"></script>
     <script src="dist/handlebars.templates-K7URE6B4.js"></script>
-    <script src="dist/sidebar_items-3EE76620.js"></script>
+    <script src="dist/sidebar_items-A7D02373.js"></script>
     <script src="docs_config.js"></script>
     <script async src="dist/html-PVRIOB7F.js"></script>
 
@@ -646,11 +646,39 @@ handling and the mix tasks that talk to Billing API all live under this namespac
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.WebhookFailure.html" translate="no">Plausible.Billing.PaddleBilling.WebhookFailure</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Schema representing a Paddle Billing webhook that passed signature
+verification but could not be processed.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.WebhookFixtures.html" translate="no">Plausible.Billing.PaddleBilling.WebhookFixtures</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Builders of Paddle Billing webhook events and signed webhook requests.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="Plausible.Billing.PaddleBilling.WebhookSignature.html" translate="no">Plausible.Billing.PaddleBilling.WebhookSignature</a>
 
   </div>
 
     <div class="summary-synopsis"><p>Verifies the <code class="inline">Paddle-Signature</code> header of Paddle Billing webhooks.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.Webhooks.html" translate="no">Plausible.Billing.PaddleBilling.Webhooks</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Handles Paddle Billing <code class="inline">subscription.created</code> and <code class="inline">subscription.updated</code> events.</p></div>
 
 </div>
 <div class="summary-row">
@@ -2845,6 +2873,33 @@ ClickHouse funnel query based on <a href="Plausible.Funnel.html"><code class="in
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="Plausible.Stats.FunnelQuery.html" translate="no">Plausible.Stats.FunnelQuery</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>A query that evaluates a saved funnel.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.FunnelQuery.Builder.html" translate="no">Plausible.Stats.FunnelQuery.Builder</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Builds a <code class="inline">%FunnelQuery{}</code> from <code class="inline">%FunnelQuery.ParsedParams{}</code>.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.FunnelQuery.DashboardParser.html" translate="no">Plausible.Stats.FunnelQuery.DashboardParser</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Parses the params of a dashboard funnel query into <code class="inline">%FunnelQuery.ParsedParams{}</code>.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="Plausible.Stats.Goal.Revenue.html" translate="no">Plausible.Stats.Goal.Revenue</a>
 
   </div>
@@ -3828,6 +3883,15 @@ sent us engagement data in the past.</p></div>
     <a href="PlausibleWeb.Api.InternalController.html" translate="no">PlausibleWeb.Api.InternalController</a>
 
   </div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.Api.PaddleBillingController.html" translate="no">PlausibleWeb.Api.PaddleBillingController</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Receives Paddle Billing webhooks.</p></div>
 
 </div>
 <div class="summary-row">
@@ -4974,11 +5038,58 @@ are served without sessions.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Message.html" translate="no">PlausibleWeb.MCP.Message</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>A JSON-RPC 2.0 message: a request (with an <code class="inline">id</code>) or a notification (without).</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Protocol.html" translate="no">PlausibleWeb.MCP.Protocol</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>The rules and the wire format of the Model Context Protocol (MCP).</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="PlausibleWeb.MCP.RateLimit.html" translate="no">PlausibleWeb.MCP.RateLimit</a>
 
   </div>
 
     <div class="summary-synopsis"><p>Rate limits for MCP requests.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.TestTools.html" translate="no">PlausibleWeb.MCP.TestTools</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>MCP tools that the MCP conformance suite calls in the E2E tests.
+<code class="inline">config/e2e_test.exs</code> adds them to <a href="PlausibleWeb.MCP.Tools.html"><code class="inline">PlausibleWeb.MCP.Tools</code></a>.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Tool.html" translate="no">PlausibleWeb.MCP.Tool</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>The behaviour of a single MCP tool. See <a href="PlausibleWeb.MCP.Tools.html"><code class="inline">PlausibleWeb.MCP.Tools</code></a> for a
+list of all tools.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Tools.html" translate="no">PlausibleWeb.MCP.Tools</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>The tools the MCP server offers, and how to call them.</p></div>
 
 </div>
 <div class="summary-row">
@@ -5624,6 +5735,16 @@ response is sent, including errors from later plugs.</p></div>
   </div>
 
     <div class="summary-synopsis"><p>Plug for bumping timeout on user session on every dashboard request.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.RawBodyReader.html" translate="no">PlausibleWeb.RawBodyReader</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p><a href="https://hexdocs.pm/plug/1.20.3/Plug.Parsers.html"><code class="inline">Plug.Parsers</code></a> body reader that keeps the raw request body in
+<code class="inline">conn.private[:raw_body]</code> for webhooks verified over the exact bytes sent.</p></div>
 
 </div>
 <div class="summary-row">

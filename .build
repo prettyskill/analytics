@@ -53,7 +53,10 @@ Plausible.Billing.PaddleBilling.Api.html
 Plausible.Billing.PaddleBilling.Migration.html
 Plausible.Billing.PaddleBilling.Subscription.html
 Plausible.Billing.PaddleBilling.SubscriptionEvent.html
+Plausible.Billing.PaddleBilling.WebhookFailure.html
+Plausible.Billing.PaddleBilling.WebhookFixtures.html
 Plausible.Billing.PaddleBilling.WebhookSignature.html
+Plausible.Billing.PaddleBilling.Webhooks.html
 Plausible.Billing.PaddleBilling.html
 Plausible.Billing.PaddleClassic.Api.html
 Plausible.Billing.PaddleClassic.DevApiMock.html
@@ -290,6 +293,9 @@ Plausible.Stats.Filters.Parser.html
 Plausible.Stats.Filters.Validations.html
 Plausible.Stats.Filters.html
 Plausible.Stats.Funnel.html
+Plausible.Stats.FunnelQuery.Builder.html
+Plausible.Stats.FunnelQuery.DashboardParser.html
+Plausible.Stats.FunnelQuery.html
 Plausible.Stats.Goal.Revenue.html
 Plausible.Stats.Goals.html
 Plausible.Stats.Imported.Base.html
@@ -397,6 +403,7 @@ PlausibleWeb.Api.Helpers.html
 PlausibleWeb.Api.Internal.AnnotationsController.html
 PlausibleWeb.Api.Internal.SegmentsController.html
 PlausibleWeb.Api.InternalController.html
+PlausibleWeb.Api.PaddleBillingController.html
 PlausibleWeb.Api.PaddleClassicController.html
 PlausibleWeb.Api.PostmarkController.html
 PlausibleWeb.Api.RateLimit.html
@@ -525,7 +532,12 @@ PlausibleWeb.Live.TwoFactorSettings.html
 PlausibleWeb.Live.Verification.html
 PlausibleWeb.LoginPreference.html
 PlausibleWeb.MCP.MCPController.html
+PlausibleWeb.MCP.Message.html
+PlausibleWeb.MCP.Protocol.html
 PlausibleWeb.MCP.RateLimit.html
+PlausibleWeb.MCP.TestTools.html
+PlausibleWeb.MCP.Tool.html
+PlausibleWeb.MCP.Tools.html
 PlausibleWeb.MJML.StatsReport.html
 PlausibleWeb.OAuth.AuthorizationRequest.html
 PlausibleWeb.OAuth.AuthorizationResponse.html
@@ -596,6 +608,7 @@ PlausibleWeb.Plugs.RecordApiRequest.html
 PlausibleWeb.Plugs.SecureEmbedHeaders.html
 PlausibleWeb.Plugs.SecureSSO.html
 PlausibleWeb.Plugs.UserSessionTouch.html
+PlausibleWeb.RawBodyReader.html
 PlausibleWeb.RemoteIP.html
 PlausibleWeb.RequireLoggedOutPlug.html
 PlausibleWeb.Router.html
@@ -640,8 +653,8 @@ dist/lato-latin-ext-300-normal-VPGGJKJL.woff2
 dist/lato-latin-ext-400-normal-N27NCBWW.woff2
 dist/lato-latin-ext-700-normal-Q2L5DVMW.woff2
 dist/remixicon-NKANDIL5.woff2
-dist/search_data-28B29238.js
-dist/sidebar_items-3EE76620.js
+dist/search_data-B5EE654B.js
+dist/sidebar_items-A7D02373.js
 index.html
 readme.html
 search.html
